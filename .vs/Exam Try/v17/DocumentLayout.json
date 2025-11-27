@@ -1,0 +1,316 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\views\\insert\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:views\\insert\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|c:\\users\\mahfu\\source\\repos\\exam try\\controllers\\detailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:controllers\\detailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\controllers\\insertcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:controllers\\insertcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\views\\details\\category.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:views\\details\\category.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\views\\details\\table.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:views\\details\\table.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\ef\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:ef\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\views\\details\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:views\\details\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\models\\rid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:models\\rid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\ef\\model1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:ef\\model1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\ef\\model1.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:ef\\model1.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\ef\\model1.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:ef\\model1.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\ef\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:ef\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\ef\\model1.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:ef\\model1.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\ef\\model1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:ef\\model1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\ef\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:ef\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|C:\\Users\\mahfu\\source\\repos\\Exam Try\\ef\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{6DB410C3-CA9A-4F07-B476-A27DDF38F550}|Exam Try.csproj|solutionrelative:ef\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Views\\Insert\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Insert\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Views\\Insert\\Index.cshtml",
+              "RelativeToolTip": "Views\\Insert\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T06:39:53.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InsertController.cs",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Controllers\\InsertController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InsertController.cs",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Controllers\\InsertController.cs",
+              "RelativeToolTip": "Controllers\\InsertController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:39:42.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Table.cshtml",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Views\\Details\\Table.cshtml",
+              "RelativeDocumentMoniker": "Views\\Details\\Table.cshtml",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Views\\Details\\Table.cshtml",
+              "RelativeToolTip": "Views\\Details\\Table.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T06:29:32.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Rid.cs",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Models\\Rid.cs",
+              "RelativeDocumentMoniker": "Models\\Rid.cs",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Models\\Rid.cs",
+              "RelativeToolTip": "Models\\Rid.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:19:58.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cshtml",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Views\\Details\\Category.cshtml",
+              "RelativeDocumentMoniker": "Views\\Details\\Category.cshtml",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Views\\Details\\Category.cshtml",
+              "RelativeToolTip": "Views\\Details\\Category.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T05:41:04.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Views\\Details\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Details\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Views\\Details\\Index.cshtml",
+              "RelativeToolTip": "Views\\Details\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T04:58:31.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "category.cs",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\category.cs",
+              "RelativeDocumentMoniker": "EF\\category.cs",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\category.cs",
+              "RelativeToolTip": "EF\\category.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T05:41:58.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DetailsController.cs",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Controllers\\DetailsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DetailsController.cs",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Controllers\\DetailsController.cs",
+              "RelativeToolTip": "Controllers\\DetailsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T04:53:33.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAACsAAAAAAAAAAAAswFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-27T04:36:39.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Model1.tt",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\Model1.tt",
+              "RelativeDocumentMoniker": "EF\\Model1.tt",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\Model1.tt",
+              "RelativeToolTip": "EF\\Model1.tt",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-27T06:11:15.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Model1.cs",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\Model1.cs",
+              "RelativeDocumentMoniker": "EF\\Model1.cs",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\Model1.cs",
+              "RelativeToolTip": "EF\\Model1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:11:21.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T04:34:17.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Model1.Context.cs",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\Model1.Context.cs",
+              "RelativeDocumentMoniker": "EF\\Model1.Context.cs",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\Model1.Context.cs",
+              "RelativeToolTip": "EF\\Model1.Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:11:03.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Model1.Context.tt",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\Model1.Context.tt",
+              "RelativeDocumentMoniker": "EF\\Model1.Context.tt",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\Model1.Context.tt",
+              "RelativeToolTip": "EF\\Model1.Context.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-27T06:11:07.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Model1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\Model1.Designer.cs",
+              "RelativeDocumentMoniker": "EF\\Model1.Designer.cs",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\Model1.Designer.cs",
+              "RelativeToolTip": "EF\\Model1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:11:11.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Model1.edmx.diagram",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\Model1.edmx.diagram",
+              "RelativeDocumentMoniker": "EF\\Model1.edmx.diagram",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\Model1.edmx.diagram",
+              "RelativeToolTip": "EF\\Model1.edmx.diagram",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-27T06:11:12.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "product.cs",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\product.cs",
+              "RelativeDocumentMoniker": "EF\\product.cs",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\product.cs",
+              "RelativeToolTip": "EF\\product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:11:22.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\Model1.edmx",
+              "RelativeDocumentMoniker": "EF\\Model1.edmx",
+              "ToolTip": "C:\\Users\\mahfu\\source\\repos\\Exam Try\\EF\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "EF\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-27T05:38:29.527Z",
+              "EditorCaption": " [Diagram1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

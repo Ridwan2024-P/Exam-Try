@@ -1,0 +1,28 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+}
+
+
+<h2>Product Table Show</h2>
+<table class="table table-bordered">
+    <tr class="bg-dsu">
+        <th>ID</th>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Category_id</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <th>@item.id</th>
+            <th>@item.product_name</th>
+            <th>@item.price</th>
+            <th>@item.category_id</th>
+        </tr>
+    }
+</table>
+
+
+
+

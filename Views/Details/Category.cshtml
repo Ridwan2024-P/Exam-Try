@@ -1,0 +1,20 @@
+﻿
+@{
+    ViewBag.Title = "Category";
+}
+
+
+<h2>Category Table Show</h2>
+<table class="table table-bordered">
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+    </tr>
+    @foreach (var i in Model)
+    {
+        <tr>
+            <th>@i.id</th>
+        </tr>
+    }
+</table>
+

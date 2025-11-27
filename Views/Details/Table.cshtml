@@ -1,0 +1,41 @@
+﻿
+@{
+    ViewBag.Title = "Table";
+}
+<h2>Table</h2>
+<h2>Product Table Show</h2>
+<table class="table table-bordered">
+    <tr class="bg-dsu">
+        <th>ID</th>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Category_id</th>
+    </tr>
+    @foreach (var item in Model.products)
+    {
+        <tr>
+            <th>@item.id</th>
+            <th>@item.product_name</th>
+            <th>@item.price</th>
+            <th>@item.category_id</th>
+        </tr>
+    }
+</table>
+
+
+
+<h2>Category Table Show</h2>
+<table class="table table-bordered">
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+    </tr>
+    @foreach (var i in Model.categories)
+    {
+        <tr>
+            <th>@i.id</th>
+            <th>@i.category_name</th>
+        </tr>
+    }
+</table>
+
